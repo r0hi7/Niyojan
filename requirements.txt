@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+tensorflow
+python-multipart
+jinja2
+sqlite-utils
+email-validator
+passlib
+bcrypt
+python-jose

@@ -1,0 +1,78 @@
+# ============================
+# Python / FastAPI / Poetry
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.db-journal
+*.pid
+*.seed
+
+# Virtual environments
+.env/
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+
+# Poetry virtualenv cache
+.poetry/
+
+# ============================
+# Environment and Config Files
+# ============================
+.env
+.env.local
+.env.production
+.env.development
+*.pem
+*.key
+*.crt
+
+# ============================
+# System / IDE Files
+# ============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.bak
+*.swp
+
+# ============================
+# Reports, Outputs, Cache
+# ============================
+/reports/
+*.pdf
+*.csv
+/logs/
+/__pycache__/
+/*.tmp
+*.cache
+*.npy
+*.h5
+*.keras
+
+# ============================
+# Node.js / Frontend
+# ============================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.eslintcache
+frontend/.turbo
+frontend/.next
+
+# ============================
+# Build / Temporary / Backups
+# ============================
+build/
+tmp/
+temp/
+*.zip
+*.tar.gz
